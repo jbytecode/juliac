@@ -1,4 +1,15 @@
+# Warning
+
+This is a very early review of the juliac (about 2024, September). JuliaC is now developed in a separate repository: 
+
+https://github.com/JuliaLang/Juliac.jl
+
+and examples provided in this repository are not guaranteed to work with the latest version of JuliaC.
+
+
+
 # juliac
+
 
 Examples for Julia's generating small binary executables and libraries feature.
 
